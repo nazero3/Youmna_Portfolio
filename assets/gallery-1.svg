@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbe8e2" />
+      <stop offset="100%" stop-color="#8aa89d" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g1)" />
+  <rect x="130" y="120" width="460" height="300" fill="#f5f9f7" opacity="0.8" />
+  <rect x="640" y="180" width="430" height="260" fill="#f5f9f7" opacity="0.7" />
+  <rect x="130" y="460" width="940" height="210" fill="#123126" opacity="0.2" />
+  <text x="600" y="740" text-anchor="middle" fill="#244337" font-family="Inter, Arial" font-size="44">
+    Healthcare Concept Preview
+  </text>
+</svg>

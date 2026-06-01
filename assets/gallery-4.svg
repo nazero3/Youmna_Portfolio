@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d5dfda" />
+      <stop offset="100%" stop-color="#7c978c" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g4)" />
+  <rect x="110" y="520" width="980" height="160" fill="#213a31" opacity="0.3" />
+  <rect x="150" y="220" width="900" height="230" fill="#f5f9f6" opacity="0.72" />
+  <line x1="180" y1="620" x2="1020" y2="620" stroke="#f5f9f6" stroke-width="6" stroke-dasharray="20 18" />
+  <text x="600" y="740" text-anchor="middle" fill="#1f3a2f" font-family="Inter, Arial" font-size="44">
+    Transit Station Preview
+  </text>
+</svg>

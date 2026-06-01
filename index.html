@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yomna Rabah | Architect Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Yomna Rabah, an architecture graduate focused on design, 3D visualization, and creative calm spaces."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" data-i18n="brand">Yomna Rabah</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#gallery" data-i18n="navGallery">Gallery</a>
+          <a href="#skills" data-i18n="navSkills">Skills</a>
+          <a href="#experience" data-i18n="navExperience">Experience</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="control-group">
+          <button id="lang-toggle" class="theme-toggle" type="button" aria-label="Switch language">
+            AR
+          </button>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+            Calm Mode
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section reveal">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow" data-i18n="heroEyebrow">Architectural Portfolio</p>
+            <h1 data-i18n="heroTitle">Designing spaces that feel thoughtful, human, and calm.</h1>
+            <p class="hero-text" data-i18n="heroText">
+              I am Yomna Rabah, a recent architecture graduate with a strong passion for architectural
+              design, visualization, and artistic creativity. I enjoy turning ideas into clear, elegant,
+              and functional spaces.
+            </p>
+            <div class="cta-group">
+              <a class="btn primary" href="Yomna_Rabah_CV_Final.pdf" target="_blank" rel="noopener">
+                <span data-i18n="viewCv">View CV</span>
+              </a>
+              <a class="btn" href="project.pdf" target="_blank" rel="noopener">
+                <span data-i18n="viewProjectWork">View Project Work</span>
+              </a>
+            </div>
+          </div>
+          <aside class="hero-card">
+            <h2 data-i18n="quickProfile">Quick Profile</h2>
+            <ul>
+              <li><strong data-i18n="degreeLabel">Degree:</strong> <span data-i18n="degreeValue">Bachelor of Architecture (2026)</span></li>
+              <li><strong data-i18n="focusLabel">Focus:</strong> <span data-i18n="focusValue">Design + 3D Visualization</span></li>
+              <li><strong data-i18n="locationLabel">Location:</strong> <span data-i18n="locationValue">Syria</span></li>
+              <li><strong data-i18n="languagesLabel">Languages:</strong> <span data-i18n="languagesValue">Arabic, English</span></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="container narrow">
+          <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+          <h2 data-i18n="aboutTitle">Creative architect with a practical mindset.</h2>
+          <p data-i18n="aboutText">
+            I combine architectural planning with visual storytelling to communicate projects clearly.
+            Through studio projects and internship experience, I have built confidence in developing
+            concepts, preparing drawings, and delivering compelling presentations.
+          </p>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="projectsEyebrow">Academic Projects</p>
+              <h2 data-i18n="projectsTitle">Selected design work</h2>
+            </div>
+            <div class="filters" role="group" aria-label="Filter projects">
+              <button class="filter-btn active" type="button" data-filter="all" data-i18n="filterAll">All</button>
+              <button class="filter-btn" type="button" data-filter="healthcare" data-i18n="filterHealthcare">Healthcare</button>
+              <button class="filter-btn" type="button" data-filter="sustainable" data-i18n="filterSustainable">Sustainable</button>
+              <button class="filter-btn" type="button" data-filter="public" data-i18n="filterPublic">Public Space</button>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="card project-card" data-category="healthcare">
+              <h3 data-i18n="p1Title">Specialized Oncology Hospital</h3>
+              <p data-i18n="p1Text">
+                Designed a patient-centered hospital with efficient medical workflows, clear zoning, and
+                supportive healing spaces.
+              </p>
+              <span data-i18n="p1Tools">Tools: AutoCAD, Revit</span>
+            </article>
+            <article class="card project-card" data-category="sustainable">
+              <h3 data-i18n="p2Title">Sustainable Environmental Research Center</h3>
+              <p data-i18n="p2Text">
+                Proposed an eco-focused research facility integrating sustainable strategies and landscape
+                responsiveness.
+              </p>
+              <span data-i18n="p2Tools">Tools: Lumion, Photoshop</span>
+            </article>
+            <article class="card project-card" data-category="public">
+              <h3 data-i18n="p3Title">Public Park Design</h3>
+              <p data-i18n="p3Text">
+                Developed a public landscape concept that encourages community interaction, recreation,
+                and spatial comfort.
+              </p>
+              <span data-i18n="p3Tools">Tools: 3D Visualization, Concept Design</span>
+            </article>
+            <article class="card project-card" data-category="public">
+              <h3 data-i18n="p4Title">Bus Station Design</h3>
+              <p data-i18n="p4Text">
+                Created a functional transit hub focused on accessibility, user flow, and modern form.
+              </p>
+              <span data-i18n="p4Tools">Tools: Architectural Planning</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section reveal">
+        <div class="container">
+          <p class="eyebrow" data-i18n="galleryEyebrow">Visual Gallery</p>
+          <h2 data-i18n="galleryTitle">Project atmosphere and concept moods</h2>
+          <p class="gallery-note" data-i18n="galleryNote">
+            Replace these preview images with your actual renders anytime by editing the image files in
+            the assets folder.
+          </p>
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <img src="assets/gallery-1.svg" alt="Hospital concept board" loading="lazy" />
+              <figcaption data-i18n="galleryCap1">Healthcare planning concept</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/gallery-2.svg" alt="Sustainable center concept board" loading="lazy" />
+              <figcaption data-i18n="galleryCap2">Environmental integration concept</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/gallery-3.svg" alt="Park design mood board" loading="lazy" />
+              <figcaption data-i18n="galleryCap3">Public park and landscape concept</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/gallery-4.svg" alt="Bus station concept board" loading="lazy" />
+              <figcaption data-i18n="galleryCap4">Transit flow and form concept</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="showcase" class="section reveal">
+        <div class="container">
+          <p class="eyebrow" data-i18n="showcaseEyebrow">Animated Showcase</p>
+          <h2 data-i18n="showcaseTitle">Design principles in motion</h2>
+          <div class="showcase-track">
+            <div class="showcase-row">
+              <article class="showcase-card" data-i18n="showcase1">Human comfort first</article>
+              <article class="showcase-card" data-i18n="showcase2">Clear circulation logic</article>
+              <article class="showcase-card" data-i18n="showcase3">Calm material expression</article>
+              <article class="showcase-card" data-i18n="showcase4">Sustainable planning mindset</article>
+              <article class="showcase-card" data-i18n="showcase5">Artistic drawing spirit</article>
+              <article class="showcase-card" data-i18n="showcase6">Visual storytelling</article>
+              <article class="showcase-card" data-i18n="showcase1">Human comfort first</article>
+              <article class="showcase-card" data-i18n="showcase2">Clear circulation logic</article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section reveal">
+        <div class="container">
+          <p class="eyebrow" data-i18n="skillsEyebrow">Skills</p>
+          <h2 data-i18n="skillsTitle">Software and strengths</h2>
+          <div class="chip-list">
+            <span class="chip">AutoCAD</span>
+            <span class="chip">Revit</span>
+            <span class="chip">Photoshop</span>
+            <span class="chip">Lumion</span>
+            <span class="chip">3ds Max</span>
+            <span class="chip">V-Ray</span>
+            <span class="chip">Architectural Design</span>
+            <span class="chip">Visualization</span>
+            <span class="chip">Teamwork</span>
+            <span class="chip">Communication</span>
+            <span class="chip">Hand Drawing</span>
+            <span class="chip">Sketching</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section reveal">
+        <div class="container timeline-wrap">
+          <p class="eyebrow" data-i18n="expEyebrow">Experience & Education</p>
+          <h2 data-i18n="expTitle">Current journey</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <h3 data-i18n="e1Title">Intern Architect — Vertex Design</h3>
+              <p data-i18n="e1Text">
+                Currently receiving practical training and gaining experience in architectural design
+                processes and office workflow.
+              </p>
+            </article>
+            <article class="timeline-item">
+              <h3 data-i18n="e2Title">Bachelor’s Degree in Architecture — Arab International University</h3>
+              <p data-i18n="e2Text">Graduation year: 2026</p>
+            </article>
+            <article class="timeline-item">
+              <h3 data-i18n="e3Title">Activities & Achievements</h3>
+              <p data-i18n="e3Text">
+                Participated in an art exhibition with a hand-drawn portrait of Nelson Mandela and
+                continue practicing artistic drawing.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer reveal">
+      <div class="container footer-grid">
+        <div>
+          <h2 data-i18n="contactTitle">Let’s design meaningful spaces together.</h2>
+          <p data-i18n="contactText">Open to internship and junior architect opportunities.</p>
+          <form class="contact-form" action="https://formsubmit.co/rainbowrainbow909@gmail.com" method="POST">
+            <label>
+              <span data-i18n="formName">Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span data-i18n="formEmail">Email</span>
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              <span data-i18n="formMessage">Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_subject" value="New Portfolio Message" />
+            <button class="btn primary" type="submit" data-i18n="formSend">Send Message</button>
+          </form>
+        </div>
+        <ul class="contact-list">
+          <li><a href="mailto:rainbowrainbow909@gmail.com">rainbowrainbow909@gmail.com</a></li>
+          <li><a href="tel:+963934853750">+963 934 853 750</a></li>
+          <li><a href="Yomna_Rabah_CV_Final.pdf" target="_blank" rel="noopener" data-i18n="downloadCv">Download CV</a></li>
+          <li>
+            <a
+              href="https://wa.me/963934853750?text=Hello%20Yomna%2C%20I%20visited%20your%20portfolio."
+              target="_blank"
+              rel="noopener"
+              data-i18n="whatsappCta"
+              >Chat on WhatsApp</a
+            >
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
